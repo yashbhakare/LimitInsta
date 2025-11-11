@@ -1,0 +1,17 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <solid android:color="#ffffff"/> <!-- White card -->
+
+    <corners android:radius="16dp"/> <!-- Rounded corners -->
+
+    <padding
+        android:left="10dp"
+        android:top="10dp"
+        android:right="10dp"
+        android:bottom="10dp"/>
+
+    <stroke
+        android:width="2dp"
+        android:color="#dddddd"/> <!-- Light gray border -->
+</shape>

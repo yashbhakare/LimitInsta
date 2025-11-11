@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">LimitInsta</string>
+    <string name="service_description">Service to block Instagram instantly when time ends</string>
+
+</resources>
